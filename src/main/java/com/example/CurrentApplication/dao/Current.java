@@ -18,4 +18,6 @@ public class Current {
 	private String email;
 	private String village;
 	private String street;
+	private String doorNo;
+	private String mobileNo;
 }
